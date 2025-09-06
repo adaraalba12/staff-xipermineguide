@@ -1,0 +1,179 @@
+/* ==========================
+   Xipermine - Estilos Oficiales
+   ========================== */
+
+/* Fuente */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --verde: #1f8a34;
+  --amarillo: #f2c23a;
+  --negro: #1e1e1e;
+  --gris: #666;
+  --fondo: #fafafa;
+  --blanco: #fff;
+  --radius: 14px;
+  --sombra: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--fondo);
+  color: var(--negro);
+  line-height: 1.7;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: linear-gradient(90deg, var(--verde), var(--amarillo));
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: var(--sombra);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--blanco);
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 30px;
+  transition: 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Header */
+header {
+  margin-top: 90px;
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(180deg, rgba(31,138,52,0.05), rgba(242,194,58,0.05));
+  border-radius: var(--radius);
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: var(--sombra);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: var(--verde);
+  margin-bottom: 12px;
+}
+
+header p {
+  color: var(--gris);
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* Contenedor */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Secciones */
+section {
+  margin: 30px 0;
+  background: var(--blanco);
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+  transition: transform 0.25s;
+}
+
+section:hover {
+  transform: translateY(-4px);
+}
+
+section h2 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--verde);
+}
+
+.section-accent {
+  width: 8px;
+  height: 30px;
+  background: linear-gradient(var(--verde), var(--amarillo));
+  border-radius: 4px;
+}
+
+section h3 {
+  margin-top: 18px;
+  font-size: 1.3rem;
+  color: var(--negro);
+}
+
+section p,
+section li {
+  font-size: 1rem;
+  color: var(--gris);
+  margin-bottom: 10px;
+}
+
+ul, ol {
+  margin: 10px 0 10px 20px;
+}
+
+/* Código */
+pre {
+  background: #1e1e1e;
+  color: #f2f2f2;
+  padding: 16px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: monospace;
+  margin: 14px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: var(--verde);
+  color: var(--blanco);
+  padding: 18px;
+  margin-top: 40px;
+  border-top-left-radius: var(--radius);
+  border-top-right-radius: var(--radius);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  .navbar ul {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  section {
+    padding: 20px;
+  }
+}
